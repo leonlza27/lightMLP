@@ -4,7 +4,7 @@
 #include "mlpCCore/mlp/mlp.h"
 
 typedef struct modeldef_pyhandle{
-    PyObject_HEAD;
+    PyObject_HEAD
     uint32_t lyrscnt;
     netLyrConf *modeldef;
 }modeldef_pyhandle;

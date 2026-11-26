@@ -7,7 +7,7 @@
 #include <stddef.h>
 
 typedef struct arr_pyhandle{
-    PyObject_HEAD;
+    PyObject_HEAD
     uint32_t size;          //总容量
     qfix *data;             //数据
 }arr_pyhandle;

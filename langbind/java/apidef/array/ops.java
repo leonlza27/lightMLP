@@ -5,6 +5,7 @@ public class ops{
     static{
         System.loadLibrary("arrops_jni");
     }
+    public static boolean usemt = false;
 
     public native static void vadd(arr arr1, arr arr2, arr arrout);
     public native static void vsub(arr arr1, arr arr2, arr arrout);

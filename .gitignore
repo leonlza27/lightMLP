@@ -8,3 +8,5 @@
 mlpCCore/mlp/.debug/
 
 langbind/java/.debug
+
+.mypy_cache
