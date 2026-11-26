@@ -50,6 +50,7 @@ typedef int32_t qf_cur_cast;
 #define QF_EXP_LUT exp_lut_q16
 #endif
 
+#ifdef lut_needed
 #ifdef BP_Q8p8_Acquire
 static const f_q8_8 exp_lut_q8[128] = {
 0,0,0,0,0,0,0,0,
@@ -104,6 +105,7 @@ static const f_q16_16 exp_lut_q16[256] = {
 76223351,81159224,86414722,92010541,97968720,104312724,111067535,118259758,
 125917715,134071567,142753424,151997479,161840136,172320158,183478818,195360062
 };
+#endif
 #endif
 
 //不同位宽指针长度定义

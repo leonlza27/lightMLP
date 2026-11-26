@@ -2,6 +2,7 @@
 #define builtin_ac_callbacks
 
 #include "../CustomConf.h"
+#define exp_qf_needed
 #include "../qfix_ops/qfix_op.h"
 
 enum actp{
@@ -111,4 +112,5 @@ static qfix grad_linear(qfix input, qfix _){
     return Q_1p0;
 }
 
+#undef exp_qf_needed
 #endif

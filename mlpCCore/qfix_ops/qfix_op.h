@@ -37,7 +37,9 @@ static inline qfix qfix_div(qfix num1, qfix num2){
     return (qfix)(((_tmp_larger)num1 << QSHIFT) / num2);
 }
 
+#ifdef exp_qf_needed
 qfix exp_qfix(qfix x);
+#endif
 
 #ifdef __cplusplus
 }

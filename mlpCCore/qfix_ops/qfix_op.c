@@ -1,3 +1,4 @@
+#define lut_needed
 #include "qfix_op.h"
 
 qfix exp_qfix(qfix x){
@@ -41,3 +42,5 @@ qfix exp_qfix(qfix x){
     return qfix_mul(en,er);
     */
 }
+
+#undef lut_needed
