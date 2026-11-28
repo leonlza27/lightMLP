@@ -19,7 +19,7 @@ public final class arr{
     public native void fromarray(double []data);
     public native void toarray(double []data_dest);
 
-    private native long len();
-    private native double item(long idx);
-    private native void setitem(long idx, double value);
+    public native long len();
+    public native double item(long idx);
+    public native void setitem(long idx, double value);
 }

@@ -8,7 +8,7 @@ set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/pc_release/core)
 
 #模型文件导出库(filedump.c 经由 mlp.h 间接引用 builtin_ac_callback.h 中的 Sigmoid/Tanh 等,
 #这些 static 函数体内调用 exp_qfix, 故必须一并编译 qfix_ops/qfix_op.c)
-add_library(lmlp_fioop SHARED mlp/filedump.c qfix_ops/qfix_op.c)
+add_library(lmlp_fioop SHARED mlp/filedump.c)
 
 #基本运算
 add_library(lmlpcore_basic SHARED mlp/mlp.c qfix_ops/qfix_op.c mlp/convop.c)

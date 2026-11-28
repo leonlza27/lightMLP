@@ -287,5 +287,6 @@ JNIEXPORT void JNICALL Java_array_ops_mtpose
         arr_mtpose_mt(v1->data, m, n, vo->data);
     }else{
         arr_mtpose(v1->data, m, n, vo->data);
-    }    
+    }
+    
 }
